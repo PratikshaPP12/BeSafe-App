@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "344180466283",
+    "project_id": "safetyappwomen-82f7d",
+    "storage_bucket": "safetyappwomen-82f7d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344180466283:android:885bd30ceed3f5a969c72e",
+        "android_client_info": {
+          "package_name": "com.example.safetyappwomen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBks17B79FeMy52Qve8geBCzdrl3d7Rrl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
